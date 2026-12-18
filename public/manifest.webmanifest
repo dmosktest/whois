@@ -1,0 +1,35 @@
+{
+  "id": "/",
+  "name": "whois",
+  "short_name": "whois",
+  "description": "Online WHOIS and RDAP lookup for domains and IP addresses: registrar, dates, statuses, nameservers and network.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/en/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#17110c",
+  "theme_color": "#17110c",
+  "categories": ["utilities", "developer"],
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
